@@ -1,0 +1,15 @@
+info:
+  name: Deletar link
+  type: http
+  seq: 2
+
+http:
+  method: DELETE
+  url: http://localhost:3334/api/links
+  auth: inherit
+
+settings:
+  encodeUrl: true
+  timeout: 0
+  followRedirects: true
+  maxRedirects: 5
